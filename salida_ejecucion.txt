@@ -1,0 +1,17 @@
+=== Comportamientos iniciales ===
+Soy un guerrero.
+Ataca con una espada.
+Se mueve corriendo r?pidamente.
+
+Soy un arquero.
+Ataca disparando una flecha con arco.
+Se mueve caminando cuidadosamente.
+
+=== Cambio din?mico de comportamientos ===
+Soy un guerrero.
+Ataca con un hacha pesada.
+Se mueve teletransport?ndose.
+
+Soy un arquero.
+Ataca con una espada.
+Se mueve corriendo r?pidamente.

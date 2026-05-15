@@ -1,0 +1,72 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam classFontStyle bold
+
+title Patrón Estrategia - Personajes, Armas y Movimiento
+
+interface WeaponBehavior {
+  + attack(): void
+}
+
+class Sword {
+  + attack(): void
+}
+
+class Bow {
+  + attack(): void
+}
+
+class Axe {
+  + attack(): void
+}
+
+interface MoveBehavior {
+  + move(): void
+}
+
+class Run {
+  + move(): void
+}
+
+class Walk {
+  + move(): void
+}
+
+class Teleport {
+  + move(): void
+}
+
+abstract class Character {
+  - weapon: WeaponBehavior
+  - moveBehavior: MoveBehavior
+  + performAttack(): void
+  + performMove(): void
+  + setWeapon(weapon: WeaponBehavior): void
+  + setMoveBehavior(moveBehavior: MoveBehavior): void
+  + display(): void
+}
+
+class Warrior {
+  + display(): void
+}
+
+class Archer {
+  + display(): void
+}
+
+WeaponBehavior <|.. Sword
+WeaponBehavior <|.. Bow
+WeaponBehavior <|.. Axe
+
+MoveBehavior <|.. Run
+MoveBehavior <|.. Walk
+MoveBehavior <|.. Teleport
+
+Character <|-- Warrior
+Character <|-- Archer
+
+Character o-- WeaponBehavior
+Character o-- MoveBehavior
+
+@enduml
